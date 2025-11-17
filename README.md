@@ -3,10 +3,6 @@
 A simple personal portfolio website built with React and Vite.
 
 ## Links
-- **GitHub Repository:** [your-github-link]
-- **Live Website:** [your-deployment-link]
+- **GitHub Repository:** https://github.com/NabhanVNazar/personal_portfolio
+- **Live Website:** 
 
-## Run Locally
-1. Clone the repository
-2. Run `npm install`
-3. Run `npm run dev`
